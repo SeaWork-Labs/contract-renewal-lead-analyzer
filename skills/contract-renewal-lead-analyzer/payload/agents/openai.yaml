@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: 续约前哨｜到期项目线索分析
+display_name_en: Contract Renewal Lead Analyst
+short_description: 从合同和采购信息提取已披露期限，整理待核验的到期与续采线索
+description: 分析公开合同信息、采购公告和用户提供资料中的服务期限及续采迹象，输出可追溯的到期线索和核验清单；未披露的信息标待核验，不推断自动续约、采购意向或确定商机。
+default_prompt: 使用 $contract-renewal-lead-analyzer 分析合同期限与到期项目线索，区分原文事实、待核验信号和采购阶段，并保留来源链接。
+examples_zh:
+  - 查江苏近30天合同信息中与物业服务相关的记录，先看第1页，提取公告明确的服务期限和结束日期，并附来源链接。
+  - 分析我上传的合同台账，筛出未来180天内明确到期的项目；没有明确期限的单独列为待核验，不推算到期日。
+  - 根据我提供的往年采购公告和合同，整理可能续采的项目线索，区分已披露事实、合理线索和需要采购方确认的事项。
+examples_en:
+  - Search Jiangsu contract notices from the past 30 days for property services. Start with page one and extract only disclosed service terms and end dates with source links.
+  - Review my contract register for projects explicitly ending within 180 days. Put records without a disclosed term in a separate verification list; do not calculate an assumed end date.
+  - Use the procurement notices and contracts I provide to organize possible re-procurement leads, separating disclosed facts from signals and items requiring confirmation.
+interface:
+  display_name: 续约前哨｜到期项目线索分析
+  short_description: 提取合同期限并整理待核验的到期与续采线索
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $contract-renewal-lead-analyzer 区分合同期限事实、续采信号和待核验项，保留原文链接。
